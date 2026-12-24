@@ -1,3 +1,4 @@
 title: Tangent Minds
 description: ADHD coaching in London
 theme: minima
+permalink: /blog/:title
