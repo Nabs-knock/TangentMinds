@@ -1,10 +1,9 @@
 ---
 layout: post
-title: "Welcome to Tangent Minds"
+title: "The Signs I Didn't Want to See"
 date: 2026-12-23
+description: "A father's honest story of missing his son's ADHD, what was happening under the surface, and why it led him to ADHD coaching."
 ---
-
-# The Signs I Didn't Want to See
 
 I want to start with a confession. For years, my son was struggling right in front of me, and I didn't see it. Or maybe, if I'm honest, I didn't want to see it.
 
@@ -31,4 +30,3 @@ ADHD coaching is one of the most practical kinds of help available. It isn't the
 If some of this feels uncomfortably close to home, please don't do what I did. Listen to that instinct, whether it's yours or your partner's. Having your child assessed doesn't mean putting a label on them. It means giving them a chance to be understood.
 
 I wish I had done it sooner. But I'm grateful we got there, and for what it taught me. That's why Tangent Minds exists. If you'd like to talk about what you're seeing in your own child, or in yourself, I offer a free 20-minute call. No pressure, no diagnosis needed. Just a conversation.
-
